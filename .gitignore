@@ -6,6 +6,5 @@ build
 .DS_Store
 filebrain.db
 config.json
-config.bat
-temp_auto_push.bat
-temp_interactive_push.bat
+
+.env

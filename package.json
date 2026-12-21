@@ -7,8 +7,8 @@
     "ai": "./bin/ai.mjs"
   },
   "scripts": {
-    "dev": "node init && tsx apps/cli/src/index.ts",
-    "dev:api": "node init && tsx apps/api/server.ts",
+    "dev": "tsx apps/cli/src/index.ts",
+    "dev:api": "tsx apps/api/server.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [
